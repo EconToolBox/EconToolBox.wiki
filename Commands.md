@@ -40,13 +40,77 @@ This will exchange one currency to another. Both currencies should have exchange
 
 > /Pay <Account type> <Account id> <currency> <amount>
 
+| Name | Type |
+| ---- | ---- |
+| Account Type | Fixed word |
+| Account id | Depends (see below) |
+| Currency | Currency id or symbol |
+| amount | number above 0 |
+
 This will allow you to pay from your balance to another account. 
 
-| Account Types | Account Id | Example |
-| ------------- | ---------- | ------- |
-| Player | Player name | ``/pay player mosemister £ 50`` |
+| Account Types | Account Id | Type | Example |
+| ------------- | ---------- | ---- | ------- |
+| Player | Player name | Offline/Online player name | ``/pay player mosemister £ 50`` |
 
 #### Permission
 
 >> eco.cmd.pay
+
+## Admin commands
+
+### Add currency
+
+> /Currency add <symbol> <name> [single display name] [multiple display name] [short display name] [worth]
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| symbol | word | The symbol of the currency |
+| name | word | The name used on the id of the currency |
+| single display name | word | The name of the currency when used in singular context |
+| multiple display name | word | The name of the currency when used in plural context |
+| short display name | word | The short name (typically initials) of the currency |
+| worth | number above 0 | The exchange rate of the currency compared to 1 |
+
+This will add a currency into the system for plugins to use (including exchange into)
+
+#### Permission
+
+>> eco.cmd.currency.add
+
+### Set default currency
+
+> /Currency set default <Currency>
+
+| Name | Type |
+| ---- | ---- |
+| Currency | Currency id or symbol |
+
+This will set the specified currency to default
+
+#### Permission
+
+>> eco.cmd.currency.set.default
+
+### Give Eco
+
+/EcoTools give <player> <currency> <amount>
+
+| Name | Type |
+| ---- | ---- |
+| player | Online or Offline player name |
+| currency | Currency id or symbol |
+| amount | number greater then 0 |
+
+This will give the player the money specified
+
+#### Permission
+
+>> eco.cmd.tools.give
+
+
+
+
+
+
 
