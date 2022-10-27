@@ -8,11 +8,9 @@ The commands written on this page may change in the future. Please also check th
 
 ### Balance
 
-> /Balance
-
-| Other ways |
-| ---------- |
-| /Bal |
+```
+/Balance
+```
 
 This will give you all your balances (one balance per currency) as well as your ``total worth`` which is the sum of all your currencies exchanged into the default currency (note that a currency may not have a exchange rate and therefore will not be in the total worth
 
@@ -28,7 +26,9 @@ For viewing other peoples balances (must have your own permission too)
 
 ### Exchange
 
-> /Exchange <Original currency> <New currency> <Amount to exchange>
+```
+/Exchange <original currency> <new currency> <amount to exchange>
+```
 
 This will exchange one currency to another. Both currencies should have exchange rates (the currency will not be suggested if it is not exchange-able) 
 
@@ -38,12 +38,14 @@ This will exchange one currency to another. Both currencies should have exchange
 
 ### Pay
 
-> /Pay <Account type> <Account id> <currency> <amount>
+```
+/Pay <account type> <account id> <currency> <amount>
+```
 
 | Name | Type |
 | ---- | ---- |
-| Account Type | Fixed word |
-| Account id | Depends (see below) |
+| account Type | Fixed word |
+| account id | Depends (see below) |
 | Currency | Currency id or symbol |
 | amount | number above 0 |
 
@@ -51,7 +53,7 @@ This will allow you to pay from your balance to another account.
 
 | Account Types | Account Id | Type | Example |
 | ------------- | ---------- | ---- | ------- |
-| Player | Player name | Offline/Online player name | ``/pay player mosemister £ 50`` |
+| Player | Player name | Online or offline player name | ``/pay player mosemister £ 50`` |
 
 #### Permission
 
@@ -61,7 +63,9 @@ This will allow you to pay from your balance to another account.
 
 ### Add currency
 
-> /Currency add <symbol> <name> [single display name] [multiple display name] [short display name] [worth]
+```
+/Currency add <symbol> <name> [single display name] [multiple display name] [short display name] [worth]
+```
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -80,11 +84,13 @@ This will add a currency into the system for plugins to use (including exchange 
 
 ### Set default currency
 
-> /Currency set default <Currency>
+```
+/Currency set default <currency>
+```
 
 | Name | Type |
 | ---- | ---- |
-| Currency | Currency id or symbol |
+| currency | Currency id or symbol |
 
 This will set the specified currency to default
 
@@ -94,7 +100,9 @@ This will set the specified currency to default
 
 ### Give Eco
 
+```
 /EcoTools give <player> <currency> <amount>
+```
 
 | Name | Type |
 | ---- | ---- |
