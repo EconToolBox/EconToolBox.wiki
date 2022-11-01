@@ -9,7 +9,7 @@ The commands written on this page may change in the future. Please also check th
 ### Balance
 
 ```
-/Balance
+/Balance ["player"/"bank"] [player name/player name "." bank name]
 ```
 
 This will give you all your balances (one balance per currency) as well as your ``total worth`` which is the sum of all your currencies exchanged into the default currency (note that a currency may not have a exchange rate and therefore will not be in the total worth
@@ -23,6 +23,18 @@ For viewing your own balance
 For viewing other peoples balances (must have your own permission too)
 
 >> eco.cmd.balance.other
+
+### Bank
+
+```
+/bank create <name>
+```
+
+This will create a new account with you as the owner
+
+#### Permissions
+
+>> eco.cmd.bank.create
 
 ### Exchange
 
@@ -82,6 +94,18 @@ This will add a currency into the system for plugins to use (including exchange 
 
 >> eco.cmd.currency.add
 
+### Remove currency
+
+```
+/currency remove <currency> [exchange to]
+```
+
+This will attempt to remove a currency from the server. The conditions for removal are that no account has a balance with the currency. For this reason there is a ``exchange to`` argument that will exchange the accounts balance to that currency if detected. 
+
+#### Permission
+
+>> eco.cmd.currency.remove
+
 ### Set default currency
 
 ```
@@ -97,6 +121,18 @@ This will set the specified currency to default
 #### Permission
 
 >> eco.cmd.currency.set.default
+
+### Set exchange value
+
+```
+/Currency set exchange <currency> [value]
+```
+
+Sets the exchange value of a currency. Setting the value to 0 or not providing one will remove the exchange value
+
+#### Permission
+
+>> eco.cmd.currency.set.exchange
 
 ### Give Eco
 
